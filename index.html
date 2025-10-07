@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>🏖️ Antalya Property - Buy, Sell & Rent Your Dream Home | Turkish Classified</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <meta name="description" content="🏡 Discover Antalya's top properties for sale, rent, or investment. Explore apartments, villas, and commercial real estate with expert support from Turkish Classified.">
+  <link href="https://fonts.googleapis.com/css?family=Rubik:700,400&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Rubik', Arial, sans-serif;
+      background: #f0f6ff;
+      color: #1d263b;
+    }
+    .hero {
+      background: linear-gradient(110deg, #5f67ea 65%, #f0f6ff 100%);
+      color: #fff;
+      text-align: center;
+      padding: 65px 0 38px 0;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero h1 {
+      font-size: 2.5rem;
+      font-weight: 700;
+      margin-bottom: 12px;
+      letter-spacing: 1.5px;
+    }
+    .hero .emoji {
+      font-size: 2.3rem;
+      vertical-align: middle;
+      margin-right: 8px;
+    }
+    .hero p {
+      color: #f9f6ff;
+      font-size: 1.18rem;
+      margin-bottom: 27px;
+    }
+    .hero .cta {
+      display: inline-block;
+      margin-top: 24px;
+      background: #f9c846;
+      color: #322c7f;
+      font-size: 1.08rem;
+      font-weight: bold;
+      border-radius: 30px;
+      padding: 14px 38px;
+      text-decoration: none;
+      box-shadow: 0 2px 8px rgba(95,103,234,0.1);
+      transition: background 0.16s, color 0.16s;
+      letter-spacing: 1px;
+    }
+    .hero .cta:hover {
+      background: #fff;
+      color: #5f67ea;
+    }
+    nav {
+      background: #322c7f;
+      padding: 14px 0;
+      text-align: center;
+    }
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      margin: 0 16px 0 0;
+      font-size: 1.06rem;
+      font-weight: 500;
+      letter-spacing: 1px;
+      transition: color 0.18s;
+      position: relative;
+    }
+    nav a:last-child { margin-right: 0;}
+    nav a:hover {
+      color: #f9c846;
+    }
+    .container {
+      max-width: 1200px;
+      margin: 40px auto;
+      padding: 0 16px;
+    }
+    .section {
+      background: #fff;
+      border-radius: 16px;
+      box-shadow: 0 2px 18px rgba(50,44,127,0.08);
+      margin-bottom: 34px;
+      padding: 32px 28px 28px 28px;
+    }
+    .section-title {
+      color: #5f67ea;
+      font-size: 1.3rem;
+      font-weight: 700;
+      margin-bottom: 17px;
+      letter-spacing: 1px;
+    }
+    .features {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+      margin-bottom: 10px;
+    }
+    .feature {
+      background: #e5eaff;
+      color: #1d263b;
+      border-radius: 12px;
+      padding: 17px 18px 16px 18px;
+      flex: 1 1 220px;
+      min-width: 180px;
+      font-size: 1.09rem;
+      margin: 8px 0;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .feature .emoji { font-size: 1.32rem; }
+    .locations-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 19px;
+      justify-content: center;
+    }
+    .loc-link {
+      background: #322c7f;
+      color: #fff;
+      padding: 8px 21px;
+      border-radius: 15px;
+      font-size: 1.01rem;
+      text-decoration: none;
+      transition: background 0.18s;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .loc-link:hover {
+      background: #f9c846;
+      color: #322c7f;
+    }
+    .property-types {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 18px;
+      margin-bottom: 15px;
+    }
+    .ptype-card {
+      background: #f5f7fe;
+      border: 1px solid #dbe2fb;
+      border-radius: 11px;
+      padding: 23px 15px 17px 15px;
+      text-align: center;
+      min-height: 145px;
+      transition: box-shadow 0.13s;
+      position: relative;
+    }
+    .ptype-card:hover {
+      box-shadow: 0 6px 18px rgba(95,103,234,0.12);
+      border-color: #f9c846;
+    }
+    .ptype-card h3 {
+      color: #322c7f;
+      margin: 0 0 9px 0;
+      font-size: 1.13rem;
+      font-weight: 600;
+      letter-spacing: 1px;
+    }
+    .ptype-card .emoji { font-size: 1.25rem; margin-bottom: 3px; }
+    .ptype-card a {
+      color: #5f67ea;
+      text-decoration: underline;
+      font-size: 0.98rem;
+    }
+    .section .subtext {
+      color: #807abb;
+      font-size: 1.04rem;
+      margin-bottom: 12px;
+    }
+    .why-antalya {
+      background: #f9c846;
+      color: #322c7f;
+      border-radius: 12px;
+      padding: 28px 20px 22px 20px;
+      margin-bottom: 32px;
+      font-size: 1.09rem;
+    }
+    .why-antalya h2 {
+      color: #322c7f;
+      margin-bottom: 8px;
+      font-size: 1.17rem;
+    }
+    .why-antalya ul {
+      margin: 0; padding-left: 18px;
+    }
+    .how-works {
+      background: #e5eaff;
+      color: #322c7f;
+      border-radius: 12px;
+      padding: 24px 18px 18px 18px;
+      margin-bottom: 32px;
+    }
+    .how-works h2 {
+      color: #5f67ea;
+      margin-bottom: 8px;
+      font-size: 1.15rem;
+    }
+    .how-works ol {
+      margin: 0; padding-left: 18px;
+    }
+    .faq {
+      background: #f5f7fe;
+      border-radius: 12px;
+      padding: 25px 18px 18px 18px;
+      margin-bottom: 25px;
+    }
+    .faq h2 {
+      color: #5f67ea;
+      font-size: 1.15rem;
+      font-weight: 700;
+      margin-bottom: 15px;
+    }
+    .faq-item {
+      margin-bottom: 16px;
+      font-size: 1.04rem;
+    }
+    .faq-item strong {
+      color: #322c7f;
+    }
+    .contact-box {
+      background: #5f67ea;
+      color: #fff;
+      border-radius: 16px;
+      padding: 43px 18px 30px 18px;
+      text-align: center;
+      margin: 40px 0 0 0;
+    }
+    .contact-box h2 {
+      margin-bottom: 10px;
+      font-size: 1.20rem;
+      color: #fff;
+      font-weight: 700;
+    }
+    .contact-info {
+      font-size: 1.13rem;
+      margin-bottom: 8px;
+    }
+    .contact-links a {
+      color: #f9c846;
+      font-weight: 600;
+      text-decoration: underline;
+      margin: 0 9px;
+      font-size: 1.07rem;
+      transition: color 0.2s;
+    }
+    .contact-links a:hover {
+      color: #fff;
+      background: #322c7f;
+      padding: 3px 7px;
+      border-radius: 8px;
+    }
+    footer {
+      background: #322c7f;
+      color: #fff;
+      text-align: center;
+      padding: 18px 0 10px 0;
+      font-size: 0.98rem;
+      margin-top: 33px;
+    }
+    @media (max-width: 800px) {
+      .features, .property-types, .locations-bar { flex-direction: column; display: block; }
+      .container { padding: 0 6px; }
+      .section, .why-antalya, .how-works, .faq { padding: 13px 5px; }
+    }
+    @media (max-width: 540px) {
+      .hero h1 { font-size: 1.18rem; }
+      .section-title { font-size: 1.01rem; }
+      .hero .cta { font-size: 0.96rem; }
+      nav a { font-size: 0.97rem; }
+    }
+  </style>
+</head>
+<body>
+  <div class="hero">
+    <span class="emoji">🏖️</span>
+    <h1>Find Your Perfect Antalya Property</h1>
+    <p>🏡 Dreaming of a sea-view apartment, luxury villa, or a smart investment? <br>
+       Your journey starts here – Turkish Classified is Antalya’s trusted property marketplace!<br>
+       <span style="font-size:1.6rem;">✨</span>
+    </p>
+    <a class="cta" href="#contact">Get Free Expert Help</a>
+  </div>
+  <nav>
+    <a href="https://turkishclassified.com">🏠 Home</a>
+    <a href="https://turkishclassified.com/category/turkey-property-for-sale">🛒 For Sale</a>
+    <a href="https://turkishclassified.com/category/turkey-property-for-rent">🔑 For Rent</a>
+    <a href="#locations">📍 Locations</a>
+    <a href="#faq">❓ FAQ</a>
+    <a href="#contact">☎️ Contact</a>
+  </nav>
+  <div class="container">
+    <section class="section">
+      <div class="section-title">Why Choose Us? <span class="emoji">🌟</span></div>
+      <div class="features">
+        <div class="feature"><span class="emoji">🔎</span> 2,000+ Verified Listings</div>
+        <div class="feature"><span class="emoji">👨‍💼</span> Direct from Owners & Agents</div>
+        <div class="feature"><span class="emoji">💸</span> No Hidden Fees or Middlemen</div>
+        <div class="feature"><span class="emoji">🌍</span> Multilingual Support</div>
+        <div class="feature"><span class="emoji">✨</span> Residency Permit Guidance</div>
+        <div class="feature"><span class="emoji">🛫</span> Full Relocation Advice</div>
+      </div>
+      <div class="subtext">Whether you’re buying, selling, or renting – Turkish Classified connects you to the best real estate in Antalya, backed by local knowledge and international service. <span class="emoji">🤝</span></div>
+    </section>
+    <section class="section" id="locations">
+      <div class="section-title">Top Antalya Hotspots <span class="emoji">📍</span></div>
+      <div class="locations-bar">
+        <a class="loc-link" href="https://turkishclassified.com/free-ads/antalya/323777" target="_blank">🏙️ Antalya City</a>
+        <a class="loc-link" href="https://turkishclassified.com/free-ads/alanya/324190" target="_blank">🏖️ Alanya</a>
+        <a class="loc-link" href="https://turkishclassified.com/free-ads/belek/321580" target="_blank">⛳ Belek</a>
+        <a class="loc-link" href="https://turkishclassified.com/free-ads/kas/308948" target="_blank">🌅 Kaş</a>
+        <a class="loc-link" href="https://turkishclassified.com/free-ads/konyaalti/324191" target="_blank">🏄‍♂️ Konyaaltı</a>
+        <a class="loc-link" href="https://turkishclassified.com/free-ads/mahmutlar/304964" target="_blank">🌴 Mahmutlar</a>
+        <a class="loc-link" href="https://turkishclassified.com/free-ads/kemer/308220" target="_blank">🏞️ Kemer</a>
+        <a class="loc-link" href="https://turkishclassified.com/free-ads/side/301238" target="_blank">🏛️ Side</a>
+        <a class="loc-link" href="https://turkishclassified.com/free-ads/lara/8074174" target="_blank">🏝️ Lara</a>
+        <a class="loc-link" href="https://turkishclassified.com/free-ads/kalkan/3241914" target="_blank">🌊 Kalkan</a>
+        <a class="loc-link" href="https://turkishclassified.com/free-ads/gazipasa/314812" target="_blank">🛬 Gazipaşa</a>
+      </div>
+      <div class="subtext">
+        <span class="emoji">📦</span> Explore more than 10 prime locations! Each area offers a unique lifestyle, investment, and scenery. 
+      </div>
+    </section>
+    <section class="section">
+      <div class="section-title">Property Types <span class="emoji">🏡</span></div>
+      <div class="property-types">
+        <div class="ptype-card">
+          <div class="emoji">🏢</div>
+          <h3>Apartments</h3>
+          <div>Modern, sea-view, city-center & smart homes.</div>
+          <a href="https://turkishclassified.com/category/turkey-property-for-sale" target="_blank">Browse Apartments</a>
+        </div>
+        <div class="ptype-card">
+          <div class="emoji">🏘️</div>
+          <h3>Villas</h3>
+          <div>Luxury, pool, golf, and beachfront villas.</div>
+          <a href="https://turkishclassified.com/category/turkey-property-for-sale" target="_blank">Browse Villas</a>
+        </div>
+        <div class="ptype-card">
+          <div class="emoji">🏬</div>
+          <h3>Commercial</h3>
+          <div>Shops, offices, hotels, and investments.</div>
+          <a href="https://turkishclassified.com/category/turkey-property-for-sale" target="_blank">View Commercial</a>
+        </div>
+        <div class="ptype-card">
+          <div class="emoji">🌄</div>
+          <h3>Land & Plots</h3>
+          <div>Residential, commercial, and investment land.</div>
+          <a href="https://turkishclassified.com/category/turkey-property-for-sale" target="_blank">See Land</a>
+        </div>
+        <div class="ptype-card">
+          <div class="emoji">🔑</div>
+          <h3>Rentals</h3>
+          <div>Short & long-term, furnished, holiday homes.</div>
+          <a href="https://turkishclassified.com/category/turkey-property-for-rent" target="_blank">See Rentals</a>
+        </div>
+      </div>
+      <div class="subtext">Can’t find what you need? <a href="#contact" style="color:#5f67ea;"><span class="emoji">💬</span> Contact us for custom listings!</a></div>
+    </section>
+    <div class="why-antalya">
+      <h2>Why Antalya? <span class="emoji">☀️</span></h2>
+      <ul>
+        <li>300+ sunny days a year and stunning beaches 🏝️</li>
+        <li>Safe, family-friendly, and cosmopolitan city 🌍</li>
+        <li>Rich history, vibrant nightlife, and amazing cuisine 🍽️</li>
+        <li>Residency by investment – easy paperwork for foreigners 🛂</li>
+        <li>Steady rental income potential 💰</li>
+        <li>International airport and first-class healthcare ✈️🏥</li>
+        <li>Perfect for families, retirees, digital nomads, and investors 👨‍👩‍👧‍👦💻</li>
+      </ul>
+    </div>
+    <div class="how-works">
+      <h2>How It Works <span class="emoji">🗺️</span></h2>
+      <ol>
+        <li><strong>Search:</strong> Find your ideal property by type, location, price, and features.</li>
+        <li><strong>Contact:</strong> Message property owners or agents directly, or reach us for expert help.</li>
+        <li><strong>Visit:</strong> Arrange a virtual or in-person tour (we help with airport pickup & city tour!).</li>
+        <li><strong>Deal:</strong> Negotiate, get legal guidance, and complete your purchase or rental with confidence.</li>
+        <li><strong>After-Sale:</strong> Enjoy settlement, utility setup, and community support from our friendly team.</li>
+      </ol>
+    </div>
+    <div class="faq" id="faq">
+      <h2>FAQ <span class="emoji">❓</span></h2>
+      <div class="faq-item">
+        <strong>Can I buy property as a foreigner?</strong> <span class="emoji">🌐</span><br>
+        Yes! Turkish laws allow foreigners to buy property in Antalya. We guide you through every step.
+      </div>
+      <div class="faq-item">
+        <strong>Is it safe to invest in Antalya?</strong> <span class="emoji">🛡️</span><br>
+        Antalya is one of Turkey’s safest, fastest-growing, and most popular markets for both living and investing.
+      </div>
+      <div class="faq-item">
+        <strong>How do I get a residency permit?</strong> <span class="emoji">🛂</span><br>
+        Property owners can apply for Turkish residency
+    Find out more about <a href="https://residencepermitturkey.com">Antalya residence permit</a>. Ask us for help!
+      </div>
+      <div class="faq-item">
+        <strong>How do I list my property?</strong> <span class="emoji">📝</span><br>
+        Simply click “Post Free Ad” on <a href="https://turkishclassified.com" target="_blank">Turkish Classified</a> – it’s fast, easy, and FREE.
+      </div>
+      <div class="faq-item">
+        <strong>Can you help with legal, translation, or after-sale?</strong> <span class="emoji">🤝</span><br>
+        Yes! Our team offers legal, translation, and after-sale services, so you have a stress-free experience.
+      </div>
+      <div class="faq-item">
+        <strong>Which languages do you support?</strong> <span class="emoji">🌍</span><br>
+        English, Russian, German, Arabic, Persian, Turkish, and more!
+      </div>
+    </div>
+    <div class="contact-box" id="contact">
+      <h2>Contact Turkish Classified <span class="emoji">☎️</span></h2>
+      <div class="contact-info">
+        <strong>Email:</strong> <a href="mailto:info@turkishclassified.com" style="color:#f9c846;">info@turkishclassified.com</a><br>
+        <strong>WhatsApp / Phone:</strong> <a href="https://wa.me/905525959459" style="color:#f9c846;" target="_blank">+90 552 59 59 4 59 2</a>
+      </div>
+      <div class="contact-links" style="margin-top: 7px;">
+        <a href="mailto:info@turkishclassified.com"><span class="emoji">📧</span> Email Us</a>
+        <a href="https://wa.me/905525959459" target="_blank"><span class="emoji">💬</span> WhatsApp</a>
+        <a href="tel:+905525959459"><span class="emoji">📲</span> Call</a>
+      </div>
+      <div style="margin-top:19px;font-size:1.03rem;">
+        <span class="emoji">⚡</span> Fast answers every day. Let us help you find your Antalya dream!
+      </div>
+    </div>
+  </div>
+  <footer>
+    &copy; 2025 Turkish Classified | Antalya Property <span class="emoji">🏡</span> <br>
+    Find out more about <a href="https://alanya-9zf.pages.dev" style="color:#f9c846;">Alanya Real Estate</a> <a href="https://antalya-e9b.pages.dev" style="color:#f9c846;">Antalya Property</a> 
+  </footer>
+</body>
+</html>
